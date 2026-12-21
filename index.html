@@ -1,0 +1,39 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noai,noimageai">
+<meta name="copyright" content="© 2026 Sweilam Engineering — Eng. Hasan Mohamed Sweilam. All rights reserved.">
+<title>151 New · Sweilam Engineering</title>
+<link rel="stylesheet" href="tour.css">
+</head>
+<body>
+<div id="stage"></div>
+<header>
+ <button id="brand" aria-label="Residence 151 home"><strong>SWEILAM</strong><small>ENGINEERING</small></button>
+ <nav><button id="overview">Overview</button><button id="interior">Interiors</button><button id="plans">Floor plan</button></nav>
+ <button class="outline" id="model">Explore 3D <span>↗</span></button>
+</header>
+<main>
+ <div class="eyebrow" id="caption"></div>
+ <h1 id="title"></h1>
+ <div class="actions"><button id="choose" class="primary">Select apartment <span>→</span></button><button id="play">▷ &nbsp; Play tour</button></div>
+</main>
+<aside hidden id="locator"><canvas width="480" height="170" id="mini"></canvas><button id="unitLabel"></button></aside>
+<footer>
+ <div id="credit">© 2026 Sweilam Engineering <a href="credits.html">Credits</a></div>
+ <div id="strip"></div>
+ <div class="step"><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></div>
+</footer>
+<dialog id="picker">
+ <div class="heading"><h2>Choose your view</h2><button aria-label="Close" id="closePicker">×</button></div>
+ <div class="pair"><label>Floor<select id="floor"><option value="0">Ground floor</option><option value="1">First floor</option><option value="2">Second floor</option><option value="3">Third floor</option><option value="4">Fourth floor</option></select></label>
+ <label>Apartment<select id="unit"><option>A</option><option>B</option></select></label></div>
+ <canvas width="960" height="340" id="plan" aria-label="Apartment plan"></canvas>
+ <label>Jump to<select id="room"></select></label>
+ <button class="primary" id="enter">Open in 3D <span>→</span></button>
+ <div class="pair"><button id="whole">View floor</button><button id="stack">Separate floors</button></div>
+</dialog>
+<script src="plan.js"></script><script src="tour.js"></script>
+</body></html>
